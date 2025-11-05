@@ -1,0 +1,14 @@
+preprocessing# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# output gabungan & metadata
+Adult Inconme (UCI)/*.csv
+Adult Inconme (UCI)/*.json
+
+# notebooks
+.ipynb_checkpoints/

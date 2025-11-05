@@ -1,0 +1,29 @@
+{
+  "missing_top": {
+    "occupation": 2809,
+    "workclass": 2799,
+    "native_country": 856
+  },
+  "target_counts": {
+    "<=50K": 37128,
+    ">50K": 11685
+  },
+  "numeric_corr_desc": {
+    "education_num": 0.3327459839702003,
+    "age": 0.2303347705502959,
+    "hours_per_week": 0.22764949440058702,
+    "capital_gain": 0.22301398145685963,
+    "capital_loss": 0.14752749360857706,
+    "fnlwgt": -0.006376199904977431
+  },
+  "notes": [
+    "Missing terbesar pada: occupation, workclass, native_country.",
+    "capital_gain & capital_loss heavy-tailed; gunakan log1p saat modelling atau binning.",
+    "Pertimbangkan drop 'fnlwgt' (sering dianggap tidak informatif untuk prediksi).",
+    "Gunakan stratified split karena kelas tidak seimbang (sekitar 76% <=50K / 24% >50K).",
+    "Kategori rare sebaiknya digabung 'Other' (threshold ~1%).",
+    "Imputasi kategori: isi NaN menjadi 'Unknown'.",
+    "Encoding kategori: One-Hot (dengan handle_unknown='ignore') saat pipeline.",
+    "Scaling numeric: StandardScaler (khususnya age, hours_per_week, log1p(capital_gain/loss))."
+  ]
+}
